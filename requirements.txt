@@ -1,0 +1,13 @@
+streamlit
+scikit-learn
+numpy
+torch
+transformers==4.57.6
+groq
+pypdf
+python-docx
+rouge-score
+python-dotenv
+networkx
+reportlab
+pytest
